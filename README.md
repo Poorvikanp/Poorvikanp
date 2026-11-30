@@ -62,6 +62,7 @@
 ## 🌐 Connect With Me
 
 [LinkedIn](https://linkedin.com/in/poorvikanp2917) · [GitHub](https://github.com/Poorvikanp)
+[Portfolio](https://www.poorvika.cv/)
 
 
 
