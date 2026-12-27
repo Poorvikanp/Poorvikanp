@@ -78,7 +78,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </p>
 
-### 🛡️ SEBI Shield — AI-Powered Security System
+### AI-Powered Security System
 
 - Developed an AI-driven synthetic media and phishing detection solution.
 - Integrated RAG, FAISS, Groq and FastAPI for intelligent threat analysis.
@@ -150,13 +150,7 @@
 
 <!-- ================= GITHUB TROPHIES ================= -->
 
-## 🏆 GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Poorvikanp&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-</p>
-
----
 
 <!-- ================= GITHUB STATS ================= -->
 
@@ -183,11 +177,6 @@
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
-## 🐍 Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Poorvikanp/Poorvikanp/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-</p>
 
 <!-- ================= LEARNING ================= -->
 
