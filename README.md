@@ -21,10 +21,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Poorvikanp&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Poorvikanp?label=Followers&style=for-the-badge&color=blue" />
-</p>
+
 
 ---
 
@@ -47,7 +44,7 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Poorvikanp">
+  <a href="https://github.com/Poorvikanp?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My%20Repositories-36BCF7?style=for-the-badge&logo=github" />
   </a>
 </p>
