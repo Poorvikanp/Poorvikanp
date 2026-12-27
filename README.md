@@ -44,7 +44,7 @@
 - FastAPI webhooks, lead classification, identity resolution and idempotent event processing.
 - 93.5% accuracy in offline lead classification evaluation.
 
-### 🛡️ SEBI Shield: Phishing and Synthetic Media Detection
+### Phishing and Synthetic Media Detection
 - Threat analysis using RAG, FAISS, Groq and FastAPI.
 - Built for the SEBI TechSprint hackathon.
 
