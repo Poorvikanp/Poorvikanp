@@ -1,24 +1,15 @@
-
 <h1 align="center">Hi 👋, I'm Poorvika N P</h1>
 
-<h3 align="center">
-AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
-</h3>
+<h3 align="center">AI Engineer | Agentic AI | RAG Systems | Full-Stack Development</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Agentic+AI+%7C+RAG+%7C+LLM+Applications;LangGraph+%7C+LangChain+%7C+FastAPI;Turning+Ideas+Into+Production-Ready+AI" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Agentic+AI+%7C+RAG+%7C+LLM+Applications;LangGraph+%7C+LangChain+%7C+FastAPI" />
 </p>
 
 <p align="center">
-  <a href="https://www.poorvika.cv/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/poorvikanp2917">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:poorvikanp245@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.poorvika.cv/"><img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/poorvikanp2917"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:poorvikanp245@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -26,61 +17,56 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
 ## 👩‍💻 About Me
 
 - 🎓 Final-year Information Science and Engineering student at Vidyavardhaka College of Engineering, Mysuru.
-- 🤖 Focused on building Agentic AI systems, RAG pipelines and LLM-powered applications.
-- 🧠 Exploring multi-agent architectures, tool calling, orchestration, memory and intelligent automation.
-- ⚙️ Experienced in developing AI-powered backend systems using Python and FastAPI.
-- 🚀 Interested in solving real-world problems through practical AI engineering.
-- 💼 Open to AI Engineer, GenAI Engineer and full-stack developer/engineer Engineer opportunities.
-- 📫 Reach me at: **poorvikanp245@gmail.com**
+- 🤖 I build agentic AI systems, RAG pipelines and LLM-powered applications.
+- ⚙️ I develop AI-powered backends with Python and FastAPI.
+- 💼 Open to AI Engineer, GenAI Engineer and Full-Stack Developer roles.
+
+---
+
+## 💼 Experience
+
+**Jr AI/ML Intern, Suprazo Technologies** (Remote, Jun–Sep 2026)
+
+- Built the company's enterprise website in React, with an English/Hindi toggle.
+- Built and tested a WhatsApp AI agent for message classification and routing.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 ShopMind — Agentic E-Commerce Assistant
+### 🤖 ShopMind: Agentic E-Commerce Assistant
+- Single-agent, multi-tool assistant built with LangGraph StateGraph and LangChain.
+- Uses Groq and FAISS for product retrieval and tool orchestration.
+- 90% tool-routing accuracy, validated with LangSmith.
 
-- Built a single-agent, multi-tool e-commerce assistant using LangGraph StateGraph and LangChain.
-- Integrated Groq LLM and FAISS for intelligent product retrieval and tool orchestration.
-- Achieved 90% tool-routing accuracy, validated through LangSmith.
+### 🔄 [LeadFlow AI: Agentic Lead Automation](https://github.com/Poorvikanp/leadflow-ai-workflow)
+- End-to-end workflow: Capture → Qualify → Store → Score → Act.
+- FastAPI webhooks, lead classification, identity resolution and idempotent event processing.
+- 93.5% accuracy in offline lead classification evaluation.
 
-### 🔄 LeadFlow AI — Agentic Lead Automation
+### 🛡️ SEBI Shield: Phishing and Synthetic Media Detection
+- Threat analysis using RAG, FAISS, Groq and FastAPI.
+- Built for the SEBI TechSprint hackathon.
 
-- Developed an end-to-end lead automation workflow covering Capture → Qualify → Store → Score → Act.
-- Implemented FastAPI webhooks, lead classification, identity resolution and idempotent event processing.
-- Achieved 93.5% accuracy in offline lead classification evaluation.
-
-**Repository:** [LeadFlow AI](https://github.com/Poorvikanp/leadflow-ai-workflow)
-
-### 🛡️AI-Powered Security System
-
-- Developed an AI-driven synthetic media and phishing detection solution.
-- Integrated RAG, FAISS, Groq and FastAPI for intelligent threat analysis.
-- Built as part of the SEBI TechSprint initiative.
-
-### 📺 RAG YouTube Chatbot
-
-- Built a timestamp-aware YouTube question-answering chatbot using Retrieval-Augmented Generation.
-- Integrated FAISS, Sentence Transformers and Groq for semantic retrieval and contextual responses.
-
-**Repository:** [RAG YouTube Chatbot](https://github.com/Poorvikanp/rag-based-youtube-chatbot)
+### 📺 [RAG YouTube Chatbot](https://github.com/Poorvikanp/rag-based-youtube-chatbot)
+- Timestamp-aware question answering over YouTube videos.
+- FAISS, Sentence Transformers and Groq for semantic retrieval and contextual answers.
 
 ### 📱 WhatsApp AI Automation Agent
+- Classifies and routes messages using whatsapp-web.js and Groq (Llama 3.1).
+- Confidence-based human escalation, Google Sheets logging and scheduled PDF reports.
 
-- Developed an automated WhatsApp message classification and routing system.
-- Integrated whatsapp-web.js and Groq (Llama 3.1) for intelligent message processing.
-- Implemented confidence-based human escalation, Google Sheets logging and scheduled PDF reports.
-
+---
 
 ## 💻 Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
-</p>
+**Languages**
 
-### AI / ML / Generative AI
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+
+**AI / ML / Generative AI**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LangGraph-2C6E49?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
@@ -88,71 +74,24 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
   <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
 </p>
 
-### Backend & Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react" />
-</p>
+**Backend and Frontend**
 
-### Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode,docker" />
-</p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react" />
 
-### Core Computer Science
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
+**Databases and Tools**
 
----
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode,docker" />
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Poorvikanp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poorvikanp&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Poorvikanp&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Poorvikanp&theme=tokyonight" />
-</p>
+**Core CS:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks
 
 ---
 
 ## 🌱 Currently Exploring
 
-- Advanced Agentic AI architectures
 - Multi-agent orchestration with LangGraph
-- Advanced RAG: Hybrid Search, BM25 and Reranking
+- Advanced RAG: hybrid search, BM25 and reranking
 - LLM evaluation and optimization
-- Scalable AI backend systems
-- AI automation and intelligent workflows
 
 ---
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/poorvikanp2917">
-    <img src="https://img.shields.io/badge/LinkedIn-Poorvika_N_P-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Poorvikanp">
-    <img src="https://img.shields.io/badge/GitHub-Poorvikanp-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.poorvika.cv/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-36BCF7?style=for-the-badge&logo=googlechrome" />
-  </a>
-</p>
-
-<p align="center">
-  <b>Building intelligent systems. Learning continuously. Engineering the future with AI. 🚀</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Poorvikanp&label=Profile%20Views&color=36BCF7&style=flat" />
-</p>
+<p align="center"><b>Building intelligent systems. Learning continuously. 🚀</b></p>
