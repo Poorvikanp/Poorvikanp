@@ -51,7 +51,7 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
 
 **Repository:** [LeadFlow AI](https://github.com/Poorvikanp/leadflow-ai-workflow)
 
-### 🛡️ SEBI Shield — AI-Powered Security System
+### 🛡️AI-Powered Security System
 
 - Developed an AI-driven synthetic media and phishing detection solution.
 - Integrated RAG, FAISS, Groq and FastAPI for intelligent threat analysis.
@@ -70,13 +70,6 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
 - Integrated whatsapp-web.js and Groq (Llama 3.1) for intelligent message processing.
 - Implemented confidence-based human escalation, Google Sheets logging and scheduled PDF reports.
 
-### 🔍 IncidentIntel — Automated Incident Analysis
-
-- Building an AI-driven incident post-mortem and root cause analysis system.
-- Exploring Granger causality, survival analysis and RAG-based playbook retrieval.
-- Integrating Kafka and Slack/JIRA workflows for incident intelligence.
-
----
 
 ## 💻 Technical Skills
 
@@ -97,7 +90,7 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
 
 ### Backend & Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,tailwind,nodejs" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react" />
 </p>
 
 ### Databases & Tools
