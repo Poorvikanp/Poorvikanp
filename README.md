@@ -30,7 +30,7 @@ AI Engineer | Agentic AI | RAG Systems | Full-Stack Development
 - 🧠 Exploring multi-agent architectures, tool calling, orchestration, memory and intelligent automation.
 - ⚙️ Experienced in developing AI-powered backend systems using Python and FastAPI.
 - 🚀 Interested in solving real-world problems through practical AI engineering.
-- 💼 Open to AI Engineer, GenAI Engineer and Forward Deployed Engineer opportunities.
+- 💼 Open to AI Engineer, GenAI Engineer and full-stack developer/engineer Engineer opportunities.
 - 📫 Reach me at: **poorvikanp245@gmail.com**
 
 ---
