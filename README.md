@@ -154,7 +154,7 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Poorvikanp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poorvikanp&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
@@ -164,15 +164,6 @@
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Poorvikanp&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 
 <!-- ================= LEARNING ================= -->
