@@ -162,6 +162,14 @@
 ---
 
 
+## Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/Poorvika_N_P17/)
+- [GitHub](https://github.com/Poorvikanp)
+- [LinkedIn](https://www.linkedin.com/in/poorvikanp2917/)
+
+
+
 
 <!-- ================= LEARNING ================= -->
 
